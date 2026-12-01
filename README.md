@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vipul01082005/Leetcode/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/vipul01082005/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/vipul01082005/Leetcode/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/vipul01082005/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0525-contiguous-array](https://github.com/vipul01082005/Leetcode/tree/master/0525-contiguous-array) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vipul01082005/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0997-find-the-town-judge](https://github.com/vipul01082005/Leetcode/tree/master/0997-find-the-town-judge) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/vipul01082005/Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/vipul01082005/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/vipul01082005/Leetcode/tree/master/0202-happy-number) |
+| [0264-ugly-number-ii](https://github.com/vipul01082005/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/vipul01082005/Leetcode/tree/master/0509-fibonacci-number) |
 | [3360-stone-removal-game](https://github.com/vipul01082005/Leetcode/tree/master/3360-stone-removal-game) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/vipul01082005/Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/vipul01082005/Leetcode/tree/master/0264-ugly-number-ii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vipul01082005/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
 |  |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/vipul01082005/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/vipul01082005/Leetcode/tree/master/0509-fibonacci-number) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vipul01082005/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vipul01082005/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
