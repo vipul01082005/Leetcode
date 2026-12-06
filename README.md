@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/vipul01082005/Leetcode/tree/master/0018-4sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vipul01082005/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0046-permutations](https://github.com/vipul01082005/Leetcode/tree/master/0046-permutations) |
+| [0066-plus-one](https://github.com/vipul01082005/Leetcode/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vipul01082005/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vipul01082005/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vipul01082005/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/vipul01082005/Leetcode/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/vipul01082005/Leetcode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/vipul01082005/Leetcode/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/vipul01082005/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/vipul01082005/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/vipul01082005/Leetcode/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/vipul01082005/Leetcode/tree/master/0264-ugly-number-ii) |
