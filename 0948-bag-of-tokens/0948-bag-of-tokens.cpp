@@ -17,7 +17,7 @@ public:
                 power+=tokens[e];
                 ans--;
                 e--;
-            } else break;  
+            } else break ;
             maxi=max(maxi,ans);
                
         }
