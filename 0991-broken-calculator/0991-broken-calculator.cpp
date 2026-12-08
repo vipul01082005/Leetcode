@@ -2,23 +2,24 @@ class Solution {
 public:
     int brokenCalc(int startValue, int target) {
         int step=0;
-        
-        if(startValue==target){
+        int st=startValue;
+        int end=target;
+        if(st==end){
             return 0;
         }
-        if(startValue>target){
-            return startValue-target;
+        if(st>end){
+            return  st-end;
         }
-        while(startValue<target){
-            if( target%2==0){
-                target/=2;
+        while(st<end){
+            if( end%2==0){
+                end/=2;
             step++;
             }else {
-               target++;
+               end++;
             step++;
             }
         }
-        return step+abs(target-startValue);
+        return step+abs(st-end);
         
     }
 };
