@@ -1,13 +1,21 @@
 class Solution {
 public:
     int maximum69Number (int num) {
-        string s=to_string(num);
-        for(int i=0;i<s.length();i++){
-            if(s[i]=='6'){
-                s[i]='9';
-                break;
+        int i=0;
+        int index=-1;
+        int numb=num;
+        while(numb>0){
+            int d=numb%10;
+            if(d==6){
+                index=i;
             }
+            i++;
+            numb/=10;
+
         }
-        return stoi(s);
+        if(index==-1){
+            return num;
+        }
+        return num+3*pow(10,index);
     }
 };
