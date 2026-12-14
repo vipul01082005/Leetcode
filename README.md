@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/vipul01082005/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1646-get-maximum-in-generated-array](https://github.com/vipul01082005/Leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vipul01082005/Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vipul01082005/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/vipul01082005/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/vipul01082005/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2256-minimum-average-difference](https://github.com/vipul01082005/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/vipul01082005/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/vipul01082005/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/vipul01082005/Leetcode/tree/master/0994-rotting-oranges) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vipul01082005/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/vipul01082005/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/vipul01082005/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vipul01082005/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/vipul01082005/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vipul01082005/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/vipul01082005/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Simulation
