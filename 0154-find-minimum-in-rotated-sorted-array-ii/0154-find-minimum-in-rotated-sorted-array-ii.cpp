@@ -16,9 +16,9 @@ public:
                  ans=min(ans,min(nums[s],nums[mid]));
                 s=mid+1;
             }else {
-                ans=min(ans,min(nums[s],nums[mid]));
                 e=mid-1;
 
+                ans=min(ans,min(nums[s],nums[mid]));
             }
         }
         return ans;
