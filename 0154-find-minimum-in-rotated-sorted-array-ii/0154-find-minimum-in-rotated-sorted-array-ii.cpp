@@ -12,7 +12,7 @@ public:
              ans=min(ans,nums[mid]);
              continue;
         }
-            if(nums[s]<=nums[mid]){
+          else  if(nums[s]<=nums[mid]){
                  ans=min(ans,min(nums[s],nums[mid]));
                 s=mid+1;
             }else {
