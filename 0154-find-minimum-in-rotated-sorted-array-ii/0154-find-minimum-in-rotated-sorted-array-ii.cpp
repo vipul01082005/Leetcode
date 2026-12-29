@@ -10,7 +10,7 @@ public:
             s=s+1;
             e=e-1;
              ans=min(ans,nums[mid]);
-             continue;
+             
         }
           else  if(nums[s]<=nums[mid]){
                  ans=min(ans,min(nums[s],nums[mid]));
