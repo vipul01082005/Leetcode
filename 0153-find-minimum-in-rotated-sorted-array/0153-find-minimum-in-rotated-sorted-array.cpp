@@ -1,6 +1,10 @@
 class Solution {
 public:
     int findMin(vector<int>& nums) {
-        return *min_element(nums.begin(),nums.end());
+        int mini=INT_MAX;
+       for(int i:nums){
+        mini=min(mini,i);
+       }
+       return mini;
     }
 };
