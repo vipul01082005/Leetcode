@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/vipul01082005/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/vipul01082005/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/vipul01082005/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vipul01082005/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/vipul01082005/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1646-get-maximum-in-generated-array](https://github.com/vipul01082005/Leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vipul01082005/Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/vipul01082005/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/vipul01082005/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/vipul01082005/Leetcode/tree/master/1201-ugly-number-iii) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vipul01082005/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vipul01082005/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Bit Manipulation
 |  |
