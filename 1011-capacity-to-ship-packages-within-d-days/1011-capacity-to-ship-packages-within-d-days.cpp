@@ -19,7 +19,7 @@ public:
       int max_w = *max_element(weights.begin(), weights.end());
         int total = accumulate(weights.begin(), weights.end(), 0);
 
-        int s = max(max_w, (total + days - 1) / days); 
+        int s = max(max_w, (total ) / days); 
         int e = total;  
         
         while (s < e) {
