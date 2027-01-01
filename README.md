@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1646-get-maximum-in-generated-array](https://github.com/vipul01082005/Leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vipul01082005/Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vipul01082005/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vipul01082005/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/vipul01082005/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/vipul01082005/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2256-minimum-average-difference](https://github.com/vipul01082005/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vipul01082005/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1201-ugly-number-iii](https://github.com/vipul01082005/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/vipul01082005/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vipul01082005/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vipul01082005/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Bit Manipulation
 |  |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/vipul01082005/Leetcode/tree/master/0455-assign-cookies) |
 | [0948-bag-of-tokens](https://github.com/vipul01082005/Leetcode/tree/master/0948-bag-of-tokens) |
 | [1202-smallest-string-with-swaps](https://github.com/vipul01082005/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vipul01082005/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/vipul01082005/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vipul01082005/Leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vipul01082005/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
